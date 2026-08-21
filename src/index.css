@@ -1,0 +1,79 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    font-family: 'Prompt', 'Kanit', sans-serif;
+    background-color: #0a0a0a;
+    color: #e4e4e7;
+  }
+
+  h1, h2, h3, .font-heading {
+    font-family: 'Kanit', sans-serif;
+  }
+
+  .font-sacred {
+    font-family: 'Cinzel Decorative', 'Kanit', serif;
+  }
+}
+
+/* Custom Spooky Glow & Animations */
+@keyframes pulse-eerie-red {
+  0%, 100% {
+    box-shadow: 0 0 15px rgba(220, 38, 38, 0.25), inset 0 0 10px rgba(139, 0, 0, 0.2);
+  }
+  50% {
+    box-shadow: 0 0 25px rgba(220, 38, 38, 0.5), inset 0 0 15px rgba(185, 28, 28, 0.35);
+  }
+}
+
+@keyframes flicker-candle {
+  0%, 100% { opacity: 0.95; filter: drop-shadow(0 0 6px #ff4500); }
+  25% { opacity: 0.75; filter: drop-shadow(0 0 3px #dc2626); }
+  50% { opacity: 1; filter: drop-shadow(0 0 10px #ef4444); }
+  75% { opacity: 0.85; filter: drop-shadow(0 0 4px #b91c1c); }
+}
+
+@keyframes float-smoke {
+  0% { transform: translateY(0) scale(1); opacity: 0.4; }
+  50% { transform: translateY(-30px) scale(1.15) translateX(10px); opacity: 0.7; }
+  100% { transform: translateY(-60px) scale(1.3) translateX(-10px); opacity: 0; }
+}
+
+.eerie-card-glow {
+  border: 1px solid rgba(139, 0, 0, 0.45);
+  background: radial-gradient(circle at 50% 0%, rgba(139, 0, 0, 0.12) 0%, rgba(10, 10, 10, 0.95) 75%);
+  transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.eerie-card-glow:hover {
+  border-color: rgba(220, 38, 38, 0.8);
+  box-shadow: 0 8px 30px rgba(139, 0, 0, 0.35), 0 0 15px rgba(220, 38, 38, 0.2);
+  transform: translateY(-2px);
+}
+
+.eerie-red-pulse {
+  animation: pulse-eerie-red 3s infinite ease-in-out;
+}
+
+.candle-flame {
+  animation: flicker-candle 1.8s infinite alternate ease-in-out;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0d0d0d;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #3f1212;
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #8b0000;
+}

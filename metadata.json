@@ -1,0 +1,10 @@
+{
+  "name": "ลาแล้วบอกด้วย - Campus Shrine Votive",
+  "description": "คอมมูนิตี้เด็กมหาลัยสำหรับโพสต์และแจกจ่ายของแก้บนจากศาลหลังเสร็จสิ้นพิธี พร้อมระบบถ่ายภาพเป็นหลักฐานและอัปเดตจำนวนคงเหลือ",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
